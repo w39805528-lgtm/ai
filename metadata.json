@@ -1,0 +1,9 @@
+{
+  "name": "Gemini Arabic Companion",
+  "description": "A sophisticated AI chat application that greets you by name and provides a personalized conversational experience in Arabic and English, including image generation, editing, and voice-to-text support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
